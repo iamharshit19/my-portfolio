@@ -5,7 +5,11 @@ export default function ProjectCard({ project, index }) {
   const num = String(index + 1).padStart(2, '0');
 
   return (
-    <article className="project-card flex h-full flex-col p-6">
+    <article
+      className={`project-card flex h-full flex-col p-6 ${
+        project.featured ? 'md:col-span-2' : ''
+      }`}
+    >
       <div className="mb-4 flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5">
           <span className="font-mono text-[11px] font-medium tabular-nums text-subtle">

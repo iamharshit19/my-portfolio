@@ -1,37 +1,62 @@
-import { FaGithub } from 'react-icons/fa';
 import {
-  SiArchlinux,
+  FiCpu,
+  FiDatabase,
+  FiEye,
+  FiGlobe,
+  FiLayers,
+  FiRadio,
+  FiRepeat,
+  FiSmartphone,
+  FiZap,
+} from 'react-icons/fi';
+import {
+  SiDocker,
   SiExpress,
   SiFastapi,
+  SiFlask,
+  SiGit,
+  SiGooglegemini,
   SiJavascript,
+  SiKeras,
+  SiLinux,
   SiMongodb,
-  SiMysql,
+  SiNextdotjs,
   SiNodedotjs,
   SiPostgresql,
   SiPython,
-  SiPytorch,
   SiReact,
   SiTensorflow,
-  SiVuedotjs,
+  SiTypescript,
 } from 'react-icons/si';
 import { education, profile, skillCategories } from '../data/portfolio';
 
 const iconMap = {
+  'LLM Applications': FiCpu,
+  'AI Agents': FiZap,
+  'RAG Pipelines': FiLayers,
+  'Gemini API': SiGooglegemini,
+  'BLIP / CLIP': FiEye,
+  TensorFlow: SiTensorflow,
+  Keras: SiKeras,
   Python: SiPython,
+  FastAPI: SiFastapi,
+  Flask: SiFlask,
+  'Node.js': SiNodedotjs,
+  'Express.js': SiExpress,
+  'REST APIs': FiGlobe,
+  WebSockets: FiRadio,
+  'CEX / DEX': FiRepeat,
   JavaScript: SiJavascript,
+  TypeScript: SiTypescript,
+  'React.js': SiReact,
+  'Next.js': SiNextdotjs,
+  'React Native': FiSmartphone,
   MongoDB: SiMongodb,
   PostgreSQL: SiPostgresql,
-  MySQL: SiMysql,
-  TensorFlow: SiTensorflow,
-  PyTorch: SiPytorch,
-  'Machine Learning': SiPython,
-  React: SiReact,
-  VueJS: SiVuedotjs,
-  FastAPI: SiFastapi,
-  'Express.js': SiExpress,
-  'Node.js': SiNodedotjs,
-  'Arch Linux': SiArchlinux,
-  Git: FaGithub,
+  SQL: FiDatabase,
+  Docker: SiDocker,
+  Linux: SiLinux,
+  Git: SiGit,
 };
 
 export default function AboutAndStack() {
@@ -57,8 +82,12 @@ export default function AboutAndStack() {
             <span className="code-str">&quot;{education.degree}&quot;</span>
             {'\n'}
             {'  '}
-            <span className="code-var">grad_year</span>   ={' '}
-            <span className="code-num">{education.gradYear}</span>
+            <span className="code-var">years</span>       ={' '}
+            <span className="code-str">&quot;{education.years}&quot;</span>
+            {'\n'}
+            {'  '}
+            <span className="code-var">cgpa</span>        ={' '}
+            <span className="code-num">&quot;{education.cgpa}&quot;</span>
             {'\n'}
             {'  '}
             <span className="code-var">focus</span>       ={' '}

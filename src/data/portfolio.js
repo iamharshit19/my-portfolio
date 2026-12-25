@@ -6,7 +6,7 @@ export const profile = {
   email: 'harshitgupta0901@gmail.com',
   github: 'https://github.com/iamharshit19',
   linkedin: 'https://linkedin.com/in/iamharshit19',
-  resume: 'https://drive.google.com/file/d/1JlcfVGSI98yzhz8puWbpWZqvOELRgOZw/view?usp=drivesdk',
+  resume: 'https://drive.google.com/file/d/1HRJpD1RcUyypScRJPcmoJy76CoqA46Id/view?usp=drive_link',
 };
 
 export const navLinks = [
